@@ -91,6 +91,11 @@ downloads the engine for your graphics card.
   <br><sub>Chat, files and a live preview in one window.</sub>
 </p>
 
+<p align="center">
+  <img src="docs/media/terminal-monitor.png" width="900" alt="Strata terminal app showing model activity, speed, memory and recent requests">
+  <br><sub>Watch your model and hardware while it runs.</sub>
+</p>
+
 ## Hardware
 
 | Supported hardware |
